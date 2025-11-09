@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NetGLAx — GLA Culture</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <h1 class="logo">NetGLAx</h1>
+    <nav>
+      <a href="https://glauniversity.in:8085/">Home</a>
+      <a href="https://www.youtube.com/watch?v=YmOJDUyfmLk">Movies</a>
+      <a href="https://glauniversity.in:8085/Main/Club">Campus</a>
+      <a href="https://glauniversity.in:8085/Main/Index">Login</a>
+      <a href="https://glauniversity.in:8085/Main/Contact">Account</a>
+    </nav>
+  </header>
+  
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <video autoplay muted loop playsinline class="background-video">
+      <source src="assets/background.mp4.mp4" type="video/mp4" />
+    </video>
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>GLA Culture</h1>
+      <p>Explore GLA University's vibrant student life, creativity, and sports culture.</p>
+    </div>
+  </section>
+
+  <!-- Clips Section -->
+  <section class="clips">
+    <h2>Explore More</h2>
+    <div class="clips-grid">
+      <div class="clip" data-video="assets/clip1.mp4" type="video/mp4">
+        <img src="assets/thumb1.jpg.jpeg" alt="clip1 thumbnail">
+        <h3>Student Life</h3>
+      </div>
+      <div class="clip" data-video="assets/clip2.mp4.mp4" type="video/mp4">
+        <img src="assets/thumb2.jpg.jpg" alt="clip2 thumbnail">
+        <h3>Beauty of GLA </h3>
+      </div>
+      <div class="clip" data-video="assets/clip3.mp4.mp4" type="video/mp4">
+        <img src="assets/thumb3.jpg.jpg" alt="clip3 thumbnail">
+        <h3>Sports</h3>
+      </div>
+      <div class="clip" data-video="assets/clip4.mp4.mp4" type="video/mp4">
+        <img src="assets/thumb4.jpg.jpg" alt="clip4 thumbnail">
+        <h3>Events</h3>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+  <div class="social-links">
+    <a href="https://wa.link/p8wk9n" target="_blank" title="WhatsApp">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+    </a>
+    <a href="https://www.instagram.com/sunny.rajputttttt" target="_blank" title="Instagram">
+      <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+    </a>
+    <a href="https://www.facebook.com/srsunnyboss" target="_blank" title="Facebook">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+    </a>
+    <a href="https://www.linkedin.com/in/dinesh-kumar-430657380?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" title="LinkedIn">
+      <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn">
+    </a>
+    <a href="https://www.youtube.com/@Rise2Killff" target="_blank" title="YouTube">
+      <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="YouTube">
+    </a>
+  </div>
+  <p>© 2025 Create By Dinesh Kumar Frome Aligarh Uttar Pradesh</p>
+</footer>
+
+  <!-- Video Modal -->
+  <div class="video-modal" id="videoModal">
+    <div class="modal-content">
+      <span class="close-btn" id="closeModal">&times;</span>
+      <video id="modalVideo" controls autoplay></video>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
